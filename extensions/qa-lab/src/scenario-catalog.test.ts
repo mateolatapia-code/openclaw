@@ -55,6 +55,7 @@ describe("qa scenario catalog", () => {
         .toSorted(),
     ).toStrictEqual(
       [
+        "channel-message-flows",
         "control-ui-chat-flow-playwright",
         "package-openclaw-for-docker",
         "plugin-lifecycle-probe",

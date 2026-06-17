@@ -641,6 +641,13 @@ describe("scripts/test-projects changed-target routing", () => {
     }
   });
 
+  it("keeps QA Lab channel flow script edits on QA e2e tests", () => {
+    expect(resolveChangedTestTargetPlan(["scripts/dev/channel-message-flows.ts"])).toEqual({
+      mode: "targets",
+      targets: ["test/e2e/qa-lab/channels/channel-message-flows.e2e.test.ts"],
+    });
+  });
+
   it("keeps shared script library edits on owner tests", () => {
     const expectedTargets = new Map([
       [
